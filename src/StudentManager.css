@@ -1,0 +1,172 @@
+/* StudentManager.css */
+
+.sm-container {
+  max-width: 860px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #1a1a1a;
+}
+
+.sm-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #1a1a1a;
+}
+
+/* ── Form card ── */
+.sm-form-card {
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,.06);
+}
+
+.sm-form-heading {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: #888;
+  margin-bottom: 1rem;
+}
+
+.sm-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.sm-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sm-field label {
+  font-size: 0.78rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.sm-field input {
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color .15s;
+}
+
+.sm-field input:focus {
+  border-color: #378ADD;
+  box-shadow: 0 0 0 3px rgba(55,138,221,.15);
+}
+
+.sm-btn-add {
+  height: 38px;
+  padding: 0 20px;
+  background: #185FA5;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .15s;
+}
+
+.sm-btn-add:hover { background: #0C447C; }
+
+.sm-error {
+  margin-top: 0.6rem;
+  font-size: 0.8rem;
+  color: #c0392b;
+}
+
+/* ── Table ── */
+.sm-table-wrapper {
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.06);
+}
+
+.sm-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.sm-table thead th {
+  background: #f5f6f7;
+  padding: 10px 14px;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: #888;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.sm-table tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background .1s;
+}
+
+.sm-table tbody tr:last-child { border-bottom: none; }
+
+.sm-table tbody tr:hover { background: #f9fafc; }
+
+.sm-table tbody td {
+  padding: 11px 14px;
+  color: #1a1a1a;
+}
+
+.sm-table code {
+  background: #eef2f7;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  color: #185FA5;
+}
+
+/* ── Delete button ── */
+.sm-btn-delete {
+  padding: 5px 14px;
+  background: #fff0f0;
+  border: 1px solid #f5c6c6;
+  border-radius: 6px;
+  color: #c0392b;
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s;
+}
+
+.sm-btn-delete:hover { background: #fde0e0; }
+
+/* ── Empty state ── */
+.sm-empty {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #aaa;
+  font-size: 0.95rem;
+  border: 1px dashed #e0e0e0;
+  border-radius: 10px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .sm-form-row {
+    grid-template-columns: 1fr;
+  }
+  .sm-btn-add { width: 100%; }
+}
